@@ -69,7 +69,7 @@
 2. 克隆本仓库
 
 ```sh
-git clone --depth=1 https://github.com/LateDreamXD/MoeKoeMusicLite.git
+git clone --depth=1 --recursive https://github.com/LateDreamXD/MoeKoeMusicLite.git
 ```
 
 3. 进入目录并安装依赖
@@ -79,18 +79,18 @@ cd MoeKoeMusicLite
 pnpm install --frozen-lockfile
 ```
 4. 启动开发者模式
-  - 在浏览器里开发
+  - 在浏览器里开发前端
   ```sh
-  pnpm run dev
+  pnpm run frontend:dev
   ```
   - 在客户端开发模式下开发
   ```sh
-  tinyjs dev
+  pnpm run dev
   ```
 
 5. 编译项目
 ```sh
-tinyjs build
+pnpm run build
 ```
 
 

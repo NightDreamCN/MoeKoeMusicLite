@@ -29,8 +29,5 @@ jobs:
           cache: true
 
       - name: Build
-        uses: DreamLateXD/tinyjs-build-action@v1
-        with:
-          name: MoeKoeMusicLite-${{ runner.os }}.zip
-          publish: false
-          upload-artifact: true
+        run: |
+          pnpm run build

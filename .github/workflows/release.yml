@@ -30,7 +30,8 @@ jobs:
           cache: true
 
       - name: Build
-        uses: DreamLateXD/tinyjs-build-action@v1
+        run: |
+          pnpm run build
 
       - name: Setup NSIS
         if: runner.os == 'Windows'

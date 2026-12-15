@@ -5,11 +5,13 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
-    "dev": "run-p backend:build frontend:dev",
-    "build": "run-p backend:build frontend:build",
+    "dev": "run-p backend:build tinyjs:dev",
+    "build": "run-p backend:build tinyjs:build",
     "backend:build": "tsdown",
     "frontend:dev": "pnpm run -C frontend dev",
-    "frontend:build": "pnpm run -C frontend build"
+    "frontend:build": "pnpm run -C frontend build",
+    "tinyjs:build": "tinyjs build",
+    "tinyjs:dev": "tinyjs dev"
   },
   "devDependencies": {
     "@latedream/moekoe-latelib-types": "^0.1.0",

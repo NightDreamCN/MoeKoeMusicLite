@@ -11,9 +11,9 @@
   },
   "backend": "backend/dist/main.js",
   "frontend": {
-    "build": "pnpm run build",
+    "build": "pnpm run frontend:build",
     "dist": "frontend/dist",
-    "dev": "pnpm run dev",
+    "dev": "pnpm run frontend:dev",
     "devUrl": "http://127.0.0.1:5173"
   },
   "pageOrigin": "app",
