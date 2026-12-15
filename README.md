@@ -125,7 +125,7 @@ MoeKoe Music 前端基于 [GNU General Public License v2.0 (GPL-2.0)](https://gi
 
 ## 👍 灵感来源
 
-API 源代码来自 [MakcRe/KuGouMusicApi](https://github.com/MakcRe/KuGouMusicApi) 
+API 源代码来自 [NightDreamCN/KuGouMusicApi@`txiki`](https://github.com/NightDreamCN/KuGouMusicApi/tree/txiki) 
 
 - [Apple Music](https://music.apple.com)
 - [YouTube Music](https://music.youtube.com)
