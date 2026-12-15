@@ -5,8 +5,8 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
-    "dev": "run-p backend:build tinyjs:dev",
-    "build": "run-p backend:build tinyjs:build",
+    "dev": "run-s backend:build tinyjs:dev",
+    "build": "run-s backend:build tinyjs:build",
     "backend:build": "tsdown",
     "frontend:dev": "pnpm run -C frontend dev",
     "frontend:build": "pnpm run -C frontend build",
