@@ -29,6 +29,9 @@ jobs:
           require-lockfile: true
           cache: true
 
+      - name: Install tinyjs
+        uses: NightDreamCN/tinyjs-setup-action@v1
+
       - name: Build
         run: |
           pnpm run build
