@@ -25,5 +25,6 @@ dist-ssr
 
 .build
 executables/*
-scripts/sec_*.nsh
+nsis/sec_*.nsh
+nsis/installer.nsi
 *Setup*.exe

@@ -41,11 +41,10 @@ jobs:
       - name: Make NSIS Installer
         if: runner.os == 'Windows'
         run: |
-          # generate sections
-          node bin/gen-sec-main.js
-          node bin/gen-sec-uninst.js
+          # generate nsi
+          node bin/gen-installer-nsi.cjs
 
-          makensis scripts/installer.nsi
+          makensis nsis/installer.nsi
 
       - name: Release
         uses: softprops/action-gh-release@v3
