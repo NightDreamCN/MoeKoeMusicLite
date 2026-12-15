@@ -2,7 +2,6 @@ import { createTray, onTray } from './modules/tray';
 import { registerHotkeys, onHotkey } from './modules/hotkey';
 import { playStartupSound } from './modules/startup-sound';
 import { openDesktopLyc } from './modules/desktop-lyc';
-import { startApiService } from './modules/api-service';
 import defaultSettings from '@/data/defaultSettings.json';
 
 import { type MoeKoeSettings } from '@latedream/moekoe-latelib-types';
@@ -14,12 +13,11 @@ const init = async (app: TinyApp) => {
 		settings = defaultSettings as MoeKoeSettings;
 	}
 
-	await startApiService(app, settings);
-
 	createTray(app);
 
 	app.win.setChrome({
 		frame: settings.nativeTitleBar === 'on',
+		windowControls: settings.nativeTitleBar === 'on',
 		menu: false,
 		panel: false
 	});

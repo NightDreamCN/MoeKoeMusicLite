@@ -1,6 +1,6 @@
 packages:
-  - api
   - frontend
+  - backend/api
 allowBuilds:
   '@parcel/watcher': false
 overrides:

@@ -24,6 +24,7 @@ jobs:
       - name: Setup PNPM + Node.js
         uses: pnpm/setup@v3
         with:
+          version: 12
           runtime: node@lts
           require-lockfile: true
           cache: true

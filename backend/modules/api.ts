@@ -1,6 +1,7 @@
 import { type MoeKoeSettings } from '@latedream/moekoe-latelib-types';
 import { registerHotkeys } from './hotkey';
 import { closeDesktopLyc, openDesktopLyc, onLycData } from './desktop-lyc';
+import { createRequest } from './request-kugouapi';
 
 export const api: Record<string, TinyApiHandler> = {
 	openMvWindow: ({ url, title }, app) => {
@@ -33,5 +34,6 @@ export const api: Record<string, TinyApiHandler> = {
 			case 'next-song':
 				return app.push('next-track');
 		}
-	}
+	},
+	requestKugouApi: ({ path, payload }, app) => createRequest(app, path, payload),
 };

@@ -1,7 +1,8 @@
-[submodule "api"]
-	path = api
-	url = https://github.com/MakcRe/KuGouMusicApi.git
 [submodule "frontend"]
 	path = frontend
 	url = https://github.com/LateDreamXD/MoeKoeMusic.git
 	branch = lite
+[submodule "backend/api"]
+	path = backend/api
+	url = git@github.com:NightDreamCN/KuGouMusicApi.git
+	branch = txiki

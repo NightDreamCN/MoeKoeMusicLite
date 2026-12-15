@@ -1,6 +1,6 @@
 {
   "$schema": "https://tinyjs.app/schema/tinyjs.schema.json",
-  "name": "MoeKoeMusic Lite",
+  "name": "MoeKoeMusicLite",
   "title": "MoeKoeMusic Lite",
   "size": "1024x768",
   "id": "cn.moekoe.music.lite",
@@ -9,12 +9,13 @@
     "url": "https://github.com/LateDreamXD/MoeKoeMusicLite/releases/download/latest/manifest.json",
     "auto": "launch"
   },
-  "backend": "backend/main.ts",
+  "backend": "backend/dist/main.js",
   "frontend": {
     "build": "pnpm run build",
     "dist": "frontend/dist",
     "dev": "pnpm run dev",
     "devUrl": "http://127.0.0.1:5173"
   },
+  "pageOrigin": "app",
   "debug": true
 }

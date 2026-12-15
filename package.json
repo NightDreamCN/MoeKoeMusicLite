@@ -5,9 +5,9 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
-    "dev": "run-p api:build frontend:dev",
-    "build": "run-p api:build frontend:build",
-    "api:build": "node bin/build-api.js",
+    "dev": "run-p backend:build frontend:dev",
+    "build": "run-p backend:build frontend:build",
+    "backend:build": "tsdown",
     "frontend:dev": "pnpm run -C frontend dev",
     "frontend:build": "pnpm run -C frontend build"
   },
@@ -15,14 +15,9 @@
     "@latedream/moekoe-latelib-types": "^0.1.0",
     "@txikijs/types": "^26.11.0",
     "@types/node": "^24.19.2",
+    "node-forge": "^1.4.4",
     "npm-run-all2": "^9.0.4",
+    "tsdown": "^0.22.14",
     "typescript": "~6.0.3"
-  },
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "^12.18.0",
-      "onFail": "download"
-    }
   }
 }
