@@ -6,9 +6,9 @@ import path from 'node:path';
 
 const projectRoot = process.cwd();
 const distArg = process.argv[2] || 'dist';
-const outArg = process.argv[3] || path.join('scripts', 'sec_main.nsh');
+const outArg = process.argv[3] || path.join('nsis', 'sec_main.nsh');
 const sectionName = process.argv[4] || 'SEC_MAIN';
-const mainExe = process.argv[5] || 'MoeKoeMusic Lite.exe';
+const mainExe = process.argv[5] || 'MoeKoeMusicLite.exe';
 
 const exclusions = ['publish'];
 const distDir = path.resolve(projectRoot, distArg);

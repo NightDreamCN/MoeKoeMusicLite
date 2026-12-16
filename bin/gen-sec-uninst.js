@@ -6,7 +6,7 @@ import path from 'node:path';
 
 const projectRoot = process.cwd();
 const distArg = process.argv[2] || 'dist';
-const outArg = process.argv[3] || path.join('scripts', 'sec_uninst.nsh');
+const outArg = process.argv[3] || path.join('nsis', 'sec_uninst.nsh');
 
 const exclusions = ['publish'];
 const distDir = path.resolve(projectRoot, distArg);

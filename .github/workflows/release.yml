@@ -55,4 +55,4 @@ jobs:
         with:
           files: |
             ./dist/publish/*
-            ./MoeKoe Music Lite_Setup_v*.exe
+            ./MoeKoeMusic Lite_Setup_v*.exe
