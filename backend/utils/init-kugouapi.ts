@@ -1,0 +1,1 @@
+tjs.env.platform = 'lite';

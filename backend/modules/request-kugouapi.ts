@@ -1,4 +1,3 @@
-import type { MoeKoeSettings } from '@latedream/moekoe-latelib-types';
 import { api } from '../api/src';
 import apiUtils from '../api/src/util';
 import { env, setEnv } from '../api/src/util/env';
@@ -53,11 +52,8 @@ export const createRequest = async (app: TinyApp, path: string, payload?: ApiPay
 		}
 	}
 
-	const settings: MoeKoeSettings = await app.store.get('settings');
 	let device: ApiDevice | undefined = await app.store.get('device');
 	if(!device) device = generateNewDevice(), app.store.set('device', device);
-
-	setEnv('platform', settings.dataSource === 'concept'? 'lite': '');
 
 	const params: Record<string, any> = {
 		...getParamsFromSearch(path),

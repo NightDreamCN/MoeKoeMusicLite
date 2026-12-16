@@ -1,3 +1,4 @@
+import './utils/init-kugouapi';
 import { createTray, onTray } from './modules/tray';
 import { registerHotkeys, onHotkey } from './modules/hotkey';
 import { playStartupSound } from './modules/startup-sound';
