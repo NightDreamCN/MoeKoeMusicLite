@@ -4,7 +4,7 @@
   "title": "MoeKoeMusic Lite",
   "size": "1024x768",
   "id": "cn.moekoe.music.lite",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "update": {
     "url": "https://github.com/LateDreamXD/MoeKoeMusicLite/releases/download/latest/manifest.json",
     "auto": "launch"
