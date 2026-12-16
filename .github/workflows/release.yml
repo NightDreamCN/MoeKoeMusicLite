@@ -12,7 +12,13 @@ jobs:
     name: Build and Upload
     strategy:
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        include:
+          - os: windows-latest
+            platform: windows
+          - os: ubuntu-latest
+            platform: linux
+          - os: macos-latest
+            platform: macos
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     steps:
@@ -34,7 +40,10 @@ jobs:
 
       - name: Build
         run: |
-          pnpm run build
+          pnpm run backend:build
+          tinyjs publish
+
+          mv 'dist/publish/manifest.json' 'dist/publish/latest-${{ matrix.platform }}.json'
 
       - name: Setup NSIS
         if: runner.os == 'Windows'
