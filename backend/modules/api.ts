@@ -23,7 +23,7 @@ export const api: Record<string, TinyApiHandler> = {
 		app.launchAtLogin.set(settings.autoStart === 'on');
 		registerHotkeys(app, settings.shortcuts);
 	},
-	desktopLyrics: ({ show }: { show: boolean }, app) => show? openDesktopLyc(app): closeDesktopLyc(app),
+	desktopLyrics: ({ show }: { show: boolean }, app) => show? openDesktopLyc(app): closeDesktopLyc(),
 	lycData: onLycData,
 	lycAction: ({ action }, app) => {
 		switch(action) {
